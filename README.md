@@ -2,6 +2,16 @@
 
 ![CI](https://github.com/tomwilkie/hiveheating/actions/workflows/ci.yml/badge.svg) ![PyPI](https://img.shields.io/pypi/v/hiveheating) ![License](https://img.shields.io/github/license/tomwilkie/hiveheating)
 
+> [!WARNING]
+> **This repository is archived and no longer maintained.** I have moved to
+> [Zigbee2MQTT](https://www.zigbee2mqtt.io/) for talking to Hive from Home Assistant, and recommend
+> that others do too: it controls the Hive hardware locally over Zigbee, with no dependency on the
+> Hive cloud. For instructions, see the Zigbee2MQTT device pages for the Hive receivers
+> ([SLR1](https://www.zigbee2mqtt.io/devices/SLR1.html) for heating only,
+> [SLR2](https://www.zigbee2mqtt.io/devices/SLR2.html) for heating and hot water) and thermostat
+> ([SLT3](https://www.zigbee2mqtt.io/devices/SLT3.html)). Later hardware revisions (SLR1b, SLR2c,
+> SLT3B, SLT6 and so on) have their own pages at the same address under their model number.
+
 An async Python library for the [Hive](https://www.hivehome.com/) smart home platform. It exists to power [tomwilkie/ha-hive](https://github.com/tomwilkie/ha-hive), a fork of the Hive integration for [Home Assistant](https://www.home-assistant.io/), and exposes exactly what that integration needs: Hive heating and hot water.
 
 > This library is a hard fork of [Pyhass/Pyhive](https://github.com/Pyhass/Pyhive), cut down to what the ha-hive integration needs and restarted at version 0.0.1. It was called `pyhive-integration` until v0.1.5 and `apyhiveapi` until v0.2.1; since v0.3.0 it is `hiveheating`, on PyPI and as the import name. Upstream's `pyhive-integration`, which Home Assistant ships for its built-in Hive integration, installs its own `apyhiveapi` and `pyhiveapi` packages, and sharing a folder with them broke imports.
